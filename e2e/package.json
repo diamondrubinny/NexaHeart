@@ -105,16 +105,16 @@
     "pwa-hardening": "tsx pwa-hardening.ts"
   },
   "dependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@nexaheart/ai": "workspace:*",
     "@nexaheart/db": "workspace:*",
     "@nexaheart/shared": "workspace:*",
     "@nexaheart/storage": "workspace:*",
     "drizzle-orm": "0.45.4",
     "fflate": "0.8.3",
-    "ioredis": "6.0.0",
-    "livekit-server-sdk": "2.19.2",
-    "playwright": "1.64.1",
+    "ioredis": "6.1.0",
+    "livekit-server-sdk": "2.20.1",
+    "playwright": "1.65.1",
     "sharp": "0.35.5"
   },
   "devDependencies": {
